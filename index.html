@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Somewhere Between — Miguel's travel journal. Food, architecture, landscapes, and people, seen through a Chilean-American lens from Atlanta.">
+  <title>Somewhere Between — Miguel's Travel Journal</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="site-nav" id="site-nav" aria-label="Site navigation">
+    <a href="index.html" class="site-nav__brand">Somewhere Between</a>
+    <ul class="site-nav__links" role="list">
+      <li><a href="#trips">Trips</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero section--flush" aria-label="Site hero">
+    <img
+      class="hero__bg"
+      src="https://source.unsplash.com/1600x900/?travel,landscape,golden-hour,road"
+      alt=""
+      role="presentation"
+      loading="eager"
+      fetchpriority="high">
+    <div class="hero__overlay" aria-hidden="true"></div>
+    <div class="hero__content container">
+      <p class="hero__eyebrow label">A travel journal by Miguel</p>
+      <h1 class="hero__title">Somewhere<br>Between</h1>
+      <p class="hero__teaser">
+        Notes from the road — the food that stopped me mid-sentence,
+        the streets that made me lose track of time,
+        the places that felt like they'd been waiting.
+      </p>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="about-block">
+        <img
+          class="about-block__photo"
+          src="https://source.unsplash.com/400x400/?portrait,man,candid,outdoor"
+          alt="Miguel, the author of Somewhere Between">
+        <div class="about-block__text">
+          <p class="label accent section-eyebrow">About the writer</p>
+          <h2 class="about-block__heading" id="about-heading">Hola, I'm Miguel.</h2>
+          <p class="about-block__body">
+            I grew up between two languages and two continents — Atlanta is home,
+            Chile is in my blood. I travel the way I eat: slowly, curiously,
+            with more questions than answers. This is not a guide.
+            It's a letter to a friend — the kind you write on a long flight home,
+            still carrying the smell of somewhere else on your jacket.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRIPS GRID -->
+  <section class="section" id="trips" style="background: var(--color-surface);" aria-labelledby="trips-heading">
+    <div class="container">
+      <p class="label accent section-eyebrow">On the road</p>
+      <h2 class="section-heading" id="trips-heading">The Journals</h2>
+      <div class="grid-cards">
+
+        <!-- Card: Morocco & Portugal (live) -->
+        <article class="card">
+          <div class="card__image">
+            <img
+              src="https://source.unsplash.com/720x405/?marrakesh,morocco,medina"
+              alt="Marrakesh medina at dusk"
+              loading="lazy">
+          </div>
+          <div class="card__body">
+            <p class="card__meta label">Morocco &amp; Portugal — April 2026</p>
+            <h3 class="card__title">An MBA on the Road</h3>
+            <p class="card__excerpt">
+              Fourteen days between two countries, two continents' worth of questions,
+              and the best egg tart in Europe. A Georgia Tech EMBA residency
+              that refused to stay in the classroom.
+            </p>
+            <a href="mba-trip.html" class="card__link">
+              Read the journal <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Placeholder 2 -->
+        <article class="card card--placeholder" aria-hidden="true">
+          <div class="card__image">
+            <img
+              src="https://source.unsplash.com/720x405/?city,travel,street"
+              alt=""
+              loading="lazy">
+          </div>
+          <div class="card__body">
+            <p class="card__meta label">Next destination</p>
+            <h3 class="card__title">Coming Soon</h3>
+            <p class="card__excerpt">The next journal is still being written.</p>
+          </div>
+        </article>
+
+        <!-- Placeholder 3 -->
+        <article class="card card--placeholder" aria-hidden="true">
+          <div class="card__image">
+            <img
+              src="https://source.unsplash.com/720x405/?landscape,mountains,road"
+              alt=""
+              loading="lazy">
+          </div>
+          <div class="card__body">
+            <p class="card__meta label">On the horizon</p>
+            <h3 class="card__title">Coming Soon</h3>
+            <p class="card__excerpt">Every trip starts with a one-way ticket.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" aria-label="Site footer">
+    <div class="site-footer__inner">
+      <div>
+        <p class="site-footer__brand">Somewhere Between</p>
+        <p class="site-footer__sub">Written by Miguel — Atlanta, GA</p>
+      </div>
+      <p class="site-footer__copy">&copy; 2026. Made with curiosity.</p>
+    </div>
+  </footer>
+
+  <script src="nav.js"></script>
+
+</body>
+</html>
